@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b16">
+  <title>PROJECT: SYSTEM</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">S</span><span>PROJECT<span class="muted">:</span> SYSTEM</span></div>
+      <span class="system-status"><i></i> SYSTEM ONLINE</span>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">PLAYER PROFILE</p>
+          <h1>Welcome back, <span id="player-name">Hunter</span>.</h1>
+          <p class="subtle">Small actions. Real progress. Your journey starts here.</p>
+        </div>
+        <button class="ghost-btn" id="edit-name" type="button">Edit profile</button>
+      </section>
+
+      <section class="level-card panel">
+        <div class="level-top">
+          <div><p class="eyebrow">CURRENT RANK</p><div class="level-line"><span class="level-number" id="level">01</span><span class="rank-name" id="rank">NOVICE</span></div></div>
+          <div class="xp-total"><strong id="total-xp">0</strong><span>TOTAL XP</span></div>
+        </div>
+        <div class="progress-label"><span>Progress to next level</span><strong id="xp-progress-label">0 / 500 XP</strong></div>
+        <div class="progress-track"><div class="progress-fill" id="xp-progress"></div></div>
+        <p class="level-note" id="level-note">Complete quests to earn XP and level up.</p>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card panel"><span class="stat-icon">⚡</span><span class="stat-label">QUESTS DONE</span><strong id="quests-done">0</strong></article>
+        <article class="stat-card panel"><span class="stat-icon">🎯</span><span class="stat-label">ACTIVE QUESTS</span><strong id="quests-active">0</strong></article>
+        <article class="stat-card panel"><span class="stat-icon">🏆</span><span class="stat-label">ACHIEVEMENTS</span><strong id="achievements">0</strong></article>
+        <article class="stat-card panel">
+  <span class="stat-icon">🔥</span>
+  <span class="stat-label">CURRENT STREAK</span>
+  <strong id="current-streak">0</strong>
+</article>
+<article class="stat-card panel">
+  <span class="stat-icon">👑</span>
+  <span class="stat-label">BEST STREAK</span>
+  <strong id="best-streak">0</strong>
+</article>
+      </section>
+
+      <section class="section-heading"><div><p class="eyebrow">YOUR DEVELOPMENT</p><h2>Skill attributes</h2></div><span class="small-note">Build one day at a time</span></section>
+      <section class="skills-grid" id="skills-grid"></section>
+
+      <section class="section-heading quests-heading"><div><p class="eyebrow">MISSION BOARD</p><h2>Daily quests</h2></div><button class="primary-btn" id="add-quest" type="button">＋ Add quest</button></section>
+      <section class="quest-list" id="quest-list"></section>
+      <p class="footer-note">Your progress is saved on this device. Be consistent, not perfect.</p>
+    </main>
+  </div>
+  <dialog id="quest-dialog">
+    <form method="dialog" id="quest-form">
+      <div class="dialog-head"><div><p class="eyebrow">NEW MISSION</p><h2>Create a quest</h2></div><button class="close-btn" value="cancel" aria-label="Close">×</button></div>
+      <label>Quest name<input id="quest-title" maxlength="60" required placeholder="e.g. Practise Python for 25 minutes"></label>
+      <label>Skill<select id="quest-skill"><option>Technology</option><option>Academics</option><option>Business</option><option>Communication</option><option>Knowledge</option><option>Personal Growth</option></select></label>
+      <label>XP reward<select id="quest-xp"><option value="20">20 XP · Easy</option><option value="40" selected>40 XP · Standard</option><option value="60">60 XP · Challenging</option></select></label>
+      <button class="primary-btn full-btn" id="save-quest" value="default">Add to mission board</button>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

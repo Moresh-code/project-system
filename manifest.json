@@ -1,0 +1,9 @@
+{
+  "name": "PROJECT: SYSTEM",
+  "short_name": "SYSTEM",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080a13",
+  "theme_color": "#090b16",
+  "description": "A personal skill progression system."
+}
